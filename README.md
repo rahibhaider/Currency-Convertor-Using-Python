@@ -14,7 +14,7 @@ This application allows users to convert one currency into another using exchang
 
 ## Technologies Used
 - Python
-- Tkinter
+- Tkinter(GUI)
 - Exchange Rate API / Static Rates
 
 ## Supported Currencies
